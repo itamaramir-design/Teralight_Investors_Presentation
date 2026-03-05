@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <title>Teralight — Investors Presentation</title>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <link href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body,#root{height:100%;background:#020617}
+    ::-webkit-scrollbar{width:4px;height:4px}
+    ::-webkit-scrollbar-track{background:#1e293b}
+    ::-webkit-scrollbar-thumb{background:#475569;border-radius:2px}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel" data-presets="react">
+const slides = [
+  {
+    id: 1,
+    type: "cover",
+    title: "TERALIGHT",
+    subtitle: "Innovative Energy",
+    tag: "Investors Presentation",
+    date: "August 2025",
+    badge: "",
+  },
+  {
+    id: 2,
+    type: "legal",
+    title: "Legal Disclaimer",
+    content: [
+      "This presentation does not constitute a public offering of securities of Teralight Ltd. (\u201cthe Company\u201d) and shall not be construed as such. It represents a general corporate and marketing overview only.",
+      "The information herein does not serve as a basis for investment decisions and does not constitute a recommendation, opinion, or substitute for a prospective investor\u2019s independent judgment. The data is summary in nature and may differ in presentation from the Company\u2019s official regulatory filings.",
+      "In any conflict between this presentation and the Company\u2019s official disclosures, the official disclosures shall prevail. Investing in securities carries inherent risk. Past performance is not indicative of future results.",
+      "This presentation contains forward-looking information as defined under the Israeli Securities Law (1968), including forecasts, targets, estimates, and projections. Such information reflects the Company\u2019s subjective assessments as of the presentation date. Actual results may differ materially due to factors outside the Company\u2019s control, including regulatory changes, grid delays, financing conditions, and macro environment shifts.",
+      "Except as required by applicable securities law, the Company undertakes no obligation to update the information contained herein."
+    ]
+  },
+  {
+    id: 3,
+    type: "highlights",
+    title: "Teralight — Company at a Glance",
+    footnotes: "(4,5)",
+    stats: [
+      { value: "~2 GW", label: "Solar Pipeline", sub: "+ ~8 GWh Storage Pipeline" },
+      { value: "14+ TWh", label: "Annual Green Output", sub: "At full buildout" },
+      { value: "150 MW", label: "Ta\u2019anach 1 Operational", sub: "Israel\u2019s largest solar project" },
+      { value: "690 MWh", label: "Storage Tender Won", sub: "First UHV storage in Israel" },
+    ],
+    bullets: [
+      "One of Israel\u2019s leading green electricity producers",
+      "Pioneer in agri-voltaic & solar fencing segments",
+      "Full value-chain control: development \u2192 EPC \u2192 O&M",
+      "Strategic partnerships serving as force multipliers",
+    ]
+  },
+  {
+    id: 4,
+    type: "pipeline",
+    title: "Company Portfolio",
+    subtitle: "",
+    footnotes: "(4,5)",
+    stages: [
+      { label: "Commercial Operation", mw: "319 MW", color: "#F0B429", icon: "\u26a1" },
+      { label: "Under Construction / RTB", mw: "463 MW + 440 MWh", color: "#38B2AC", icon: "\uD83C\uDFD7\uFE0F" },
+      { label: "Advanced Development", mw: "574 MW + 3.7 GWh", color: "#4A90D9", icon: "\uD83D\uDCB0" },
+      { label: "Early Development", mw: "620 MW + 3.5 GWh", color: "#6B7280", icon: "\uD83C\uDF31" },
+    ]
+  },
+  {
+    id: 5,
+    type: "forecast",
+    title: "COD Forecast",
+    footnotes: "(3–5,8)",
+    subtitle: "Cumulative MW & MWh \u2014 2026\u20132029",
+    chartData: [
+      { year: "2026", pv: 511, storage: 702 },
+      { year: "2027", pv: 1006, storage: 1728 },
+      { year: "2028", pv: 1586, storage: 4920 },
+      { year: "2029", pv: 1976, storage: 7686 },
+    ],
+  },
+  {
+    id: 6,
+    type: "financials",
+    title: "Annual Growth Trajectory",
+    footnotes: "(2–6)",
+    subtitle: "Projected Multi-Year Financials (\u20aa Millions)",
+    metrics: [
+      { label: "Revenue", color: "#1D4ED8", data: [281, 539, 830] },
+      { label: "EBITDA", color: "#10B981", data: [211, 396, 682] },
+      { label: "FFO", color: "#6366F1", data: [130, 233, 442] },
+      { label: "FCF", color: "#F59E0B", data: [63, 122, 275] },
+    ],
+    years: ["2026", "2027", "2028"],
+  },
+  {
+    id: 7,
+    type: "h1events",
+    title: "H1 2025 \u2014 Key Financial Milestones",
+    footnotes: "(1,2,10)",
+    events: [
+      { icon: "\uD83D\uDCC8", value: "+470%", label: "Revenue Surge", detail: "Q2 2025 revenues reached ~\u20aa25M vs. prior-year comparable quarter" },
+      { icon: "\uD83D\uDCB0", value: "+430%", label: "Gross Profit Growth", detail: "Gross profit climbed to ~\u20aa10M in Q2 2025" },
+      { icon: "\u2705", value: "First Ever", label: "Operating Profit", detail: "Company achieved positive operating profit of ~\u20aa7M in Q2 2025" },
+      { icon: "\uD83C\uDFE6", value: "\u20aa40M", label: "Equity Raise Completed", detail: "Capital raise closed with participation from leading institutional investors" },
+      { icon: "\uD83D\uDD28", value: "\u20aa60M+", label: "CAPEX Deployed YTD", detail: "Investment in project construction and development since year-start" },
+    ],
+  },
+  {
+    id: 8,
+    type: "milestones",
+    title: "H1 2025 \u2014 Operational Milestones",
+    items: [
+      { title: "Ta\u2019anach 1 \u2014 Fully Operational", color: "#F0B429", desc: "Israel\u2019s largest solar facility at 150 MW. CPI-linked guaranteed tariff. Potential to add storage and transition to market model." },
+      { title: "Ta\u2019anach 2 \u2014 Construction Underway", color: "#38B2AC", desc: "Financial close completed. Market-model regulation published. Construction started on Israel\u2019s largest PV+Storage project (104 MWp + 440 MWh). Migdal Insurance has joined as an equity partner in the project." },
+      { title: "Solar Fencing \u2014 Market Leadership", color: "#4A90D9", desc: "Developing dozens of projects across Israel. Pipeline exceeds 370 MWp cumulative. Unique patent and exclusive Home Front Command approval secured." },
+      { title: "Storage \u2014 Breakthrough Win", color: "#8B5CF6", desc: "Won Israel\u2019s first Ultra-High Voltage storage tender (690 MWh). Advanced pipeline: ~3 GWh standalone + ~5 GWh PV-integrated storage projects.", footnote: "(4,5)" },
+      { title: "Agri-Voltaic \u2014 Mega Projects", color: "#EC4899", desc: "Pipeline of ~500 MWp agri-voltaic projects. Partnerships with Mehadrin (major land owner) and the Moshavim Movement (400+ communities)." },
+    ],
+  },
+  {
+    id: 9,
+    type: "growth_drivers",
+    title: "Growth Engines",
+    footnotes: "",
+    subtitle: "8 Structural Competitive Advantages",
+    drivers: [
+      { icon: "\uD83C\uDF3E", title: "Solar Fencing Pioneer", desc: "Hundreds of signed community agreements nationwide" },
+      { icon: "\uD83E\uDD1D", title: "Moshavim Movement Partner", desc: "Partnership covering 400+ moshavim across Israel" },
+      { icon: "\u26a1", title: "Rising Green Energy Demand", desc: "Large PV+storage pipeline across all voltage classes" },
+      { icon: "\uD83C\uDFDB\uFE0F", title: "Strategic Partnerships", desc: "Leading market players as force multipliers" },
+      { icon: "\uD83D\uDD17", title: "Full Value Chain Control", desc: "In-house EPC & O&M lowers cost and accelerates delivery" },
+      { icon: "\uD83D\uDCCA", title: "Multiple Segments Proficiency", desc: "Low-voltage through Ultra-High Voltage coverage" },
+      { icon: "\uD83C\uDFE6", title: "Stable Revenue Anchor", desc: "Mix of guaranteed tariff and bilateral PPA contracts" },
+      { icon: "\uD83D\uDCC5", title: "~410 MWp + 2 GWh/Year", desc: "Avg. annual grid connections projected 2026\u20132029", footnote: "(4,5)" },
+    ],
+  },
+  {
+    id: 10,
+    type: "megaprojects",
+    title: "Flagship Projects",
+    footnotes: "(3–6)",
+    subtitle: "4 Anchor Assets \u00b7 Combined 604 MWp + 2.6 GWh (M NIS)",
+    projects: [
+      {
+        name: "Ta\u2019anach 1", status: "Operational \u2705", statusColor: "#10B981",
+        mw: "150 MW", storage: "\u2014", revenue: "~60", ebitda: "47", ffo: "32", capex: "518",
+        tariff: "19.4 agorot (CPI-linked)", note: "Powers ~35,000 households. Performance exceeds forecast.",
+      },
+      {
+        name: "Ta\u2019anach 2", status: "Under Construction \uD83C\uDFD7\uFE0F", statusColor: "#F59E0B",
+        mw: "104 MWp", storage: "440 MWh", revenue: "~80", ebitda: "~65", ffo: "~45", capex: "512",
+        tariff: "39.5 agorot (market model)", note: "Migdal Insurance has entered as an equity investor, paying an upfront development premium.",
+      },
+      {
+        name: "Ta\u2019anach 3", status: "Tender Won \u2705", statusColor: "#10B981",
+        mw: "150 MW", storage: "690 MWh", revenue: "~95", ebitda: "~60", ffo: "~45", capex: "~291",
+        tariff: "47 agorot", note: "Israel\u2019s first Ultra-High Voltage storage project.",
+      },
+      {
+        name: "Maglan", status: "Plan Filed \uD83D\uDCCB", statusColor: "#6366F1",
+        mw: "350 MWp", storage: "1,500 MWh", revenue: "~253", ebitda: "~195", ffo: "144", capex: "1,379",
+        tariff: "39.5 agorot (market model)", note: "Expected COD: H1 2028. Israel\u2019s largest planned utility-scale PV+Storage renewable energy project.",
+      },
+    ],
+  },
+  {
+    id: "10b",
+    type: "income_assets",
+    title: "Income-Generating Assets",
+    subtitle: "Secured-Tariff Projects \u00b7 Financial Summary (M NIS)",
+    footnotes: "(3,4)",
+    categories: [
+      {
+        name: "Ta\u2019anach 1",
+        color: "#F0B429",
+        items: [
+          "Won in competitive tender process",
+          "150 MWp operational capacity",
+          "Powers ~35,000 households/year",
+          "H1 performance above forecast",
+          "Potential to add storage & transition to market model",
+        ],
+        revenue: "~60", ebitda: "~47", ffo: "~32",
+      },
+      {
+        name: "High Voltage Projects",
+        color: "#4A90D9",
+        items: [
+          "Won in competitive tenders 1 & 3",
+          "~40 MWp total capacity",
+          "Potential to add storage & transition to market model",
+          "Positive grid response received for Na\'ama project storage add-on",
+        ],
+        revenue: "~15", ebitda: null, ffo: null,
+      },
+      {
+        name: "Rooftops & Reservoirs",
+        color: "#10B981",
+        items: [
+          "Won in competitive tenders 1 & 3 — Rooftops & Reservoirs",
+          "125 MWp total capacity",
+          "Potential to add storage & transition to market model",
+          "Storage added in three separate projects",
+        ],
+        revenue: "~55", ebitda: null, ffo: null,
+      },
+    ],
+  },
+  {
+    id: 11,
+    type: "storage",
+    title: "Energy Storage (BESS)",
+    footnotes: "(3–6)",
+    subtitle: "One of Israel\u2019s Largest Storage Pipelines",
+    bullets: [
+      "All projects will operate under market-model regulation \u2014 maximizing tariff and energy revenues",
+      "Won Israel\u2019s first Ultra-High Voltage storage tender: 690 MWh capacity",
+      "PPA signed for HV portfolio (~425 MWh RTB): projected \u20aa800M lifetime revenues; ~\u20aa37M annual revenues",
+      "Significant technological improvements and falling equipment costs enhance project economics",
+      "Avg. annual connections forecast 2026\u20132029: ~2 GWh/year",
+    ],
+    chartData: [
+      { year: "2026", mwh: 702 },
+      { year: "2027", mwh: 1728 },
+      { year: "2028", mwh: 4920 },
+      { year: "2029", mwh: 7686 },
+    ],
+  },
+  {
+    id: "12b",
+    type: "solar_fencing",
+    title: "Solar Fencing",
+    subtitle: "Leading Israel\u2019s Solar Fencing Market \u2014 A Unique, Growing Segment",
+    footnotes: "",
+    highlights: [
+      { icon: "\uD83C\uDFC6", text: "Dominant market share in Israel\u2019s solar fencing segment" },
+      { icon: "\uD83D\uDCB0", text: "Pipeline of over 370 MWp across various development stages" },
+      { icon: "\uD83D\uDCCB", text: "~100 licensing processes underway for solar fencing projects nationwide" },
+      { icon: "\u270F\uFE0F", text: "Option agreements signed with numerous moshavim across Israel for commercial operation" },
+      { icon: "\uD83D\uDD0B", text: "Significant potential for storage integration, supported by favorable regulation" },
+    ],
+    advantages: [
+      { icon: "\uD83D\uDCD1", title: "Unique Patent", desc: "Proprietary patent registered in the company\u2019s name, with exclusive Home Front Command approval \u2014 innovative solutions" },
+      { icon: "\u26A1", title: "Accelerated Permitting", desc: "Accelerated licensing processes and regulatory support shorten timelines to commercial operation" },
+      { icon: "\uD83C\uDF3E", title: "Dual Value", desc: "Unlocks land value for clients \u2014 an economic and security advantage in one" },
+      { icon: "\uD83D\uDCC8", title: "Stable Revenue", desc: "Fixed tariff preserving financial stability and secured revenues over time" },
+    ],
+  },
+  {
+    id: "12c",
+    type: "agrivoltaic",
+    title: "Agri-Voltaic",
+    subtitle: "Agri-Voltaic Projects \u2014 Optimal Land Use for Agriculture & Clean Energy",
+    footnotes: "(4,5)",
+    highlights: [
+      { icon: "\uD83E\uDD1D", text: "Strategic partnership with Mehadrin \u2014 one of Israel\u2019s largest agricultural land owners and processors, a significant force multiplier" },
+      { icon: "\uD83C\uDFD8\uFE0F", text: "Collaboration with the Moshavim Movement to maximize agri-voltaic project potential in rural areas" },
+      { icon: "\uD83D\uDD2C", text: "Advanced collaboration with Israeli technology companies to develop tailored solutions for integrated projects" },
+      { icon: "\u270F\uFE0F", text: "Portfolio of signed option agreements covering hundreds of dunams \u2014 a strong foundation for future growth" },
+      { icon: "\uD83C\uDFD7\uFE0F", text: "Pioneering the development of Israel\u2019s largest agri-voltaic project in the Ta\u2019anach area \u2014 an unprecedented scale" },
+      { icon: "\uD83D\uDCCA", text: "Advanced engagement with dozens of agricultural associations" },
+      { icon: "\uD83E\uDDEA", text: "Advanced piloting of technological solutions with multiple research companies" },
+    ],
+    benefit: "Agri-voltaic projects enable optimal use of agricultural land \u2014 generating green energy and additional income, while protecting crops from extreme sun",
+  },
+  {
+    id: 13,
+    type: "market",
+    title: "Market Opportunity",
+    footnotes: "",
+    subtitle: "Israel\u2019s Energy Transition \u2014 A Structural Tailwind",
+    stats: [
+      { value: "30%", label: "Renewables Target by 2030", sub: "Israeli government mandate" },
+      { value: "45%", label: "Clean Power by 2035", sub: "Next-phase government target" },
+      { value: "8 GW+", label: "Capacity Required", sub: "To meet 2030 mandate" },
+    ],
+    catalysts: [
+      "Ultra-High Voltage market model regulation in force \u2014 Teralight positioned with immediately available green output",
+      "New agri-voltaic land allocation: 500 dunams designated per agricultural association",
+      "National outline plan (TAMA) filed for agri-voltaic installations",
+      "Peak demand for solar fencing from agricultural communities",
+      "Growing government storage targets and dedicated regulatory incentives",
+    ],
+  },
+  {
+    id: 14,
+    type: "balance_sheet",
+    title: "Balance Sheet Snapshot",
+    footnotes: "(1)",
+    subtitle: "(\u20aa Thousands)",
+    rows: [
+      { label: "Current Assets", col1: "120,566", col2: "263,840", col3: "254,548" },
+      { label: "Non-Current Assets", col1: "1,156,625", col2: "972,074", col3: "1,010,377" },
+      { label: "Total Assets", col1: "1,277,191", col2: "1,235,914", col3: "1,264,925", bold: true },
+      { label: "Current Liabilities", col1: "147,776", col2: "115,247", col3: "177,772" },
+      { label: "Non-Current Liabilities", col1: "739,871", col2: "717,806", col3: "717,820" },
+      { label: "Total Equity", col1: "389,544", col2: "402,861", col3: "369,333", bold: true },
+      { label: "Total Liabilities & Equity", col1: "1,277,191", col2: "1,235,914", col3: "1,264,925", bold: true },
+    ],
+    headers: ["30 Jun 2025", "30 Jun 2024", "31 Dec 2024"],
+  },
+  {
+    id: 15,
+    type: "revenue_forecast",
+    title: "Revenue Forecast Detail",
+    footnotes: "(2–6)",
+    subtitle: "Projected 2026\u20132028 (M NIS)",
+    chartData: [
+      { year: "2026", revenue: 281, ebitda: 211, ffo: 130, fcf: 63 },
+      { year: "2027", revenue: 539, ebitda: 396, ffo: 233, fcf: 122 },
+      { year: "2028", revenue: 830, ebitda: 682, ffo: 442, fcf: 275 },
+    ],
+    table: {
+      headers: ["Revenue Stream", "2026", "2027", "2028"],
+      rows: [
+        ["EPC Revenue", "167", "436", "510"],
+        ["O&M Revenue", "18", "35", "56"],
+        ["Total Revenue", "281", "539", "830"],
+      ],
+    },
+    note: "Total revenue CAGR ~72% from 2026\u20132028. EBITDA margin expands from 75% to 82%.",
+  },
+  {
+    id: 16,
+    type: "closing",
+    title: "Investment Thesis",
+    subtitle: "Why Teralight \u2014 Why Now",
+    points: [
+      { icon: "\uD83C\uDFC6", text: "Market leader in Israel\u2019s fastest-growing renewable energy segments" },
+      { icon: "\uD83D\uDCCA", text: "~3x revenue growth projected 2026\u20132028 with expanding high-margin cash flows" },
+      { icon: "\u26a1", text: "150 MW flagship asset already operational, generating stable CPI-linked revenues" },
+      { icon: "\uD83D\uDD0B", text: "One of Israel\u2019s largest storage pipelines \u2014 a critical differentiator as the grid evolves" },
+      { icon: "\uD83C\uDF3E", text: "Pioneering dual-use segments (agri-voltaic, solar fencing) with proprietary IP and regulatory advantages" },
+      { icon: "\uD83D\uDD17", text: "Full value-chain control \u2014 in-house EPC + O&M drives superior project economics and execution speed" },
+      { icon: "\uD83D\uDCC8", text: "Significant asset enhancement upside via market-model transitions and storage add-ons" },
+      { icon: "\uD83E\uDD1D", text: "Deep partnerships with Moshavim Movement, Mehadrin, and institutional investors" },
+    ],
+  },
+  {
+    id: 17,
+    type: "footnotes",
+    title: "Disclaimers",
+    notes: [
+      { num: "1", text: "After the balance sheet date." },
+      { num: "2", text: "Financial results for projects (Revenue / EBITDA / FFO) are based on the Company's financial statements as of 30.06.2025 and should be read carefully together with the full set of working assumptions, explanations, and qualifications noted in the quarterly report." },
+      { num: "3", text: "Projected financial results for projects (Revenue / EBITDA / FFO) refer to a full year of commercial operation, excluding projects that are still in the early development stage." },
+      { num: "4", text: "Financial data relates to project results at 100% ownership." },
+      { num: "5", text: "The Company's assessments regarding electricity market characteristics, trends in the energy market, tariffs and their validity, commercial operation dates, equipment costs, environmental impacts, leverage ratios, project financing terms, revenues, contractual arrangements with third parties, EBITDA, FFO, ownership structures, and business exposure constitute forward-looking information as defined under the Securities Law, based on the Company's assessments as of the report date. These assessments may not materialize or may differ materially due to factors outside the Company's control, including: negative or limited grid responses, changes in construction costs, supply chain delays, permitting delays, power grid development delays, difficulties in reaching land agreements with the Israel Land Authority, forex changes, regulatory or tariff changes, financing policy changes, tender publication delays, system failures, weather changes, operational issues, electricity tariff changes, tax changes, changes in the various electricity markets, war, terrorism, or the occurrence of any of the existing risk factors. In the event that the Company fails to execute any of its projects (or any of them), the development costs invested will be written off." },
+      { num: "6", text: "Bilateral transactions in high voltage effective from 01.01.2024 — see Israel Electricity Authority Decision No. 63704 (Market Model for generation and storage facilities connected to the distribution grid). Projections are based on past experience and prevailing market agreements. It is noted that in accordance with the market arrangement, the Company may enter into a bilateral electricity sales agreement in lieu of the tariff arrangement, and in such case revenues are expected to increase." },
+      { num: "7", text: "Bilateral transactions in Ultra-High Voltage effective from 01.01.2026 — see Israel Electricity Authority Decision No. 71101 (Market Model for generation and storage facilities connected to the transmission grid). Projections are based on past experience and prevailing market agreements. It is noted that in accordance with the market arrangement, the Company may enter into a bilateral electricity sales agreement in lieu of the tariff arrangement, and in such case revenues are expected to increase." },
+      { num: "8", text: "Forecasts for commercial operation dates for certain projects have been updated in accordance with the ongoing development processes and general market impacts." },
+      { num: "9", text: "B-Light Partnership — a joint venture between Teralight Ltd. and Belichios Ltd., held equally by both partners." },
+      { num: "10", text: "Profit and loss figures are calculated in comparison to the equivalent prior-year quarter." },
+      { num: "11", text: "Current as of the report publication date: 21.08.2025." },
+    ]
+  },
+];
+
+function formatNum(n) {
+  return n.toLocaleString("en-US");
+}
+
+function MiniBar({ val, max, color }) {
+  return (
+    <div className="h-2 rounded-full bg-slate-700 w-full overflow-hidden">
+      <div style={{ width: `${Math.min((val / max) * 100, 100)}%`, backgroundColor: color }} className="h-full rounded-full" />
+    </div>
+  );
+}
+
+function BarChart({ data, keyA, keyB, colorA, colorB, labelA, labelB }) {
+  const max = Math.max(...data.map(d => Math.max(d[keyA] || 0, d[keyB] || 0)));
+  return (
+    <div className="flex items-end gap-6 h-52 mt-2">
+      {data.map((d, i) => (
+        <div key={i} className="flex flex-col items-center gap-1 flex-1">
+          <div className="flex items-end gap-2 w-full justify-center" style={{ height: "140px" }}>
+            <div className="flex flex-col items-center gap-1">
+              <span className="text-xs font-bold" style={{ color: colorA }}>{formatNum(d[keyA])}</span>
+              <div style={{ height: `${(d[keyA] / max) * 110}px`, backgroundColor: colorA, minHeight: "4px" }} className="w-7 rounded-t" />
+            </div>
+            <div className="flex flex-col items-center gap-1">
+              <span className="text-xs font-bold" style={{ color: colorB }}>{formatNum(d[keyB])}</span>
+              <div style={{ height: `${(d[keyB] / max) * 110}px`, backgroundColor: colorB, minHeight: "4px" }} className="w-7 rounded-t" />
+            </div>
+          </div>
+          <span className="text-xs text-slate-400 font-semibold">{d.year}</span>
+        </div>
+      ))}
+      <div className="flex flex-col gap-2 ml-4 self-end pb-6">
+        <span className="flex items-center gap-1.5 text-xs text-slate-300"><span style={{ backgroundColor: colorA }} className="w-3 h-3 rounded-sm inline-block" />{labelA}</span>
+        <span className="flex items-center gap-1.5 text-xs text-slate-300"><span style={{ backgroundColor: colorB }} className="w-3 h-3 rounded-sm inline-block" />{labelB}</span>
+      </div>
+    </div>
+  );
+}
+
+function SlideContent({ slide }) {
+  switch (slide.type) {
+    case "cover":
+      return (
+        <div className="flex flex-col items-center justify-center h-full text-center gap-6 relative">
+          <div className="absolute inset-0 opacity-5 pointer-events-none" style={{
+            backgroundImage: "repeating-linear-gradient(0deg,transparent,transparent 48px,rgba(240,180,41,.25) 48px,rgba(240,180,41,.25) 49px),repeating-linear-gradient(90deg,transparent,transparent 48px,rgba(240,180,41,.25) 48px,rgba(240,180,41,.25) 49px)"
+          }} />
+          <div className="flex flex-col items-center gap-2">
+            <div className="text-7xl font-black tracking-widest">
+              <span style={{ color: "#1A5C38" }}>TERA</span><span style={{ color: "#F0B429" }}>LIGHT</span>
+            </div>
+            <div className="text-slate-400 tracking-[0.35em] text-sm uppercase">{slide.subtitle}</div>
+          </div>
+          <div className="w-20 h-px bg-amber-400 opacity-40" />
+          <div className="flex flex-col items-center gap-1">
+            <div className="text-2xl font-semibold text-white tracking-wide">{slide.tag}</div>
+            <div className="text-slate-400 text-sm">{slide.date}</div>
+          </div>
+        </div>
+      );
+
+    case "legal":
+      return (
+        <div className="flex flex-col gap-4 h-full overflow-auto">
+          <h2 className="text-xl font-bold text-amber-400 tracking-wider border-b border-slate-700 pb-3">{slide.title}</h2>
+          {slide.content.map((para, i) => (
+            <p key={i} className="text-slate-300 text-xs leading-relaxed">{para}</p>
+          ))}
+        </div>
+      );
+
+    case "highlights":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <h2 className="text-2xl font-bold text-white border-b border-amber-400/30 pb-3">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+          <div className="grid grid-cols-4 gap-3">
+            {slide.stats.map((s, i) => (
+              <div key={i} className="bg-slate-800/80 border border-slate-700 rounded-xl p-4 flex flex-col gap-1">
+                <div className="text-2xl font-black text-amber-400">{s.value}</div>
+                <div className="text-white text-sm font-semibold">{s.label}</div>
+                <div className="text-slate-400 text-xs">{s.sub}</div>
+              </div>
+            ))}
+          </div>
+          <div className="grid grid-cols-2 gap-3 mt-1">
+            {slide.bullets.map((b, i) => (
+              <div key={i} className="flex items-start gap-3 bg-slate-800/50 rounded-lg p-3 border border-slate-700">
+                <span className="text-amber-400 text-sm mt-0.5 flex-shrink-0">&#9658;</span>
+                <span className="text-slate-200 text-sm">{b}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    case "pipeline":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <div className="flex flex-col gap-3 flex-1 justify-center">
+            {slide.stages.map((s, i) => (
+              <div key={i} className="flex items-center gap-4 bg-slate-800/60 border border-slate-700 rounded-xl p-4">
+                <div className="w-10 h-10 rounded-full flex items-center justify-center text-xl flex-shrink-0" style={{ backgroundColor: s.color + "22", border: `2px solid ${s.color}` }}>
+                  {s.icon}
+                </div>
+                <div className="flex-1">
+                  <div className="text-slate-400 text-xs uppercase tracking-wider">{s.label}</div>
+                  <div className="text-white font-bold text-lg mt-0.5">{s.mw}</div>
+                </div>
+                <div className="w-32">
+                  <MiniBar val={parseInt(s.mw) || 300} max={700} color={s.color} />
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="bg-slate-800/40 border border-amber-400/20 rounded-xl p-3 text-center">
+            <span className="text-amber-400 font-bold text-sm">Total Pipeline: ~2 GW Solar + ~8 GWh Storage</span>
+            <span className="text-slate-400 text-xs ml-2">&#8594; Projected 14+ TWh annual green output</span>
+          </div>
+        </div>
+      );
+
+    case "forecast":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <BarChart data={slide.chartData} keyA="pv" keyB="storage" colorA="#1A5C38" colorB="#F0B429" labelA="PV (MWp cumul.)" labelB="Storage (MWh cumul.)" />
+        </div>
+      );
+
+    case "financials":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-2 gap-4 flex-1">
+            {slide.metrics.map((m, mi) => {
+              const max = Math.max(...m.data);
+              const cagr = Math.round(((m.data[2] / m.data[0]) ** 0.5 - 1) * 100);
+              return (
+                <div key={mi} className="bg-slate-800/60 rounded-xl p-4 border border-slate-700 flex flex-col gap-3">
+                  <div className="font-bold text-sm tracking-wider" style={{ color: m.color }}>{m.label}</div>
+                  <div className="flex items-end gap-3 h-20">
+                    {m.data.map((val, vi) => (
+                      <div key={vi} className="flex flex-col items-center gap-1 flex-1">
+                        <span className="text-xs text-slate-300 font-semibold">{val}</span>
+                        <div className="w-full rounded-t" style={{ height: `${(val / max) * 56}px`, backgroundColor: m.color, minHeight: "8px" }} />
+                        <span className="text-xs text-slate-500">{slide.years[vi]}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="text-xs text-slate-400 pt-1 border-t border-slate-700">
+                    CAGR (2yr): <span className="text-green-400 font-semibold">{cagr}%</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      );
+
+    case "h1events":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <h2 className="text-2xl font-bold text-white border-b border-amber-400/30 pb-3">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+          <div className="flex flex-col gap-3 flex-1">
+            {slide.events.map((e, i) => (
+              <div key={i} className="flex items-center gap-4 bg-slate-800/60 border border-slate-700 rounded-xl px-5 py-3">
+                <div className="text-2xl w-8 text-center flex-shrink-0">{e.icon}</div>
+                <div className="w-28 flex-shrink-0">
+                  <div className="text-amber-400 font-black text-xl">{e.value}</div>
+                </div>
+                <div className="flex-1">
+                  <div className="text-white font-semibold text-sm">{e.label}</div>
+                  <div className="text-slate-400 text-xs mt-0.5">{e.detail}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    case "milestones":
+      return (
+        <div className="flex flex-col gap-3 h-full">
+          <h2 className="text-2xl font-bold text-white border-b border-amber-400/30 pb-3">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+          {slide.items.map((item, i) => (
+            <div key={i} className="flex gap-4 bg-slate-800/50 rounded-xl p-4 border border-slate-700">
+              <div className="w-1 rounded-full flex-shrink-0 self-stretch" style={{ backgroundColor: item.color }} />
+              <div>
+                <div className="font-bold text-sm" style={{ color: item.color }}>{item.title}{item.footnote && <sup className="text-amber-400 text-xs ml-1 font-normal">{item.footnote}</sup>}</div>
+                <div className="text-slate-300 text-xs mt-1 leading-relaxed">{item.desc}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+      );
+
+    case "growth_drivers":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-4 gap-3 flex-1">
+            {slide.drivers.map((d, i) => (
+              <div key={i} className="bg-slate-800/60 border border-slate-700 rounded-xl p-4 flex flex-col gap-2">
+                <div className="text-2xl">{d.icon}</div>
+                <div className="text-white font-semibold text-xs leading-tight">{d.title}{d.footnote && <sup className="text-amber-400 text-xs ml-1 font-normal">{d.footnote}</sup>}</div>
+                <div className="text-slate-400 text-xs leading-relaxed">{d.desc}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    case "megaprojects":
+      return (
+        <div className="flex flex-col gap-3 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-4 gap-3 flex-1">
+            {slide.projects.map((p, i) => (
+              <div key={i} className="bg-slate-800/60 border border-slate-700 rounded-xl p-4 flex flex-col gap-2">
+                <div className="font-black text-white text-base">{p.name}</div>
+                <div className="text-xs font-semibold" style={{ color: p.statusColor }}>{p.status}</div>
+                <div className="w-full h-px bg-slate-700 my-1" />
+                <div className="grid grid-cols-2 gap-x-2 gap-y-1 text-xs">
+                  <span className="text-slate-500">Capacity</span><span className="text-slate-200 font-semibold">{p.mw}</span>
+                  <span className="text-slate-500">Storage</span><span className="text-slate-200 font-semibold">{p.storage}</span>
+                  <span className="text-slate-500">Revenue</span><span className="text-green-400 font-semibold">{p.revenue}</span>
+                  <span className="text-slate-500">EBITDA</span><span className="text-blue-400 font-semibold">{p.ebitda}</span>
+                  <span className="text-slate-500">FFO</span><span className="text-purple-400 font-semibold">{p.ffo}</span>
+                  <span className="text-slate-500">CAPEX</span><span className="text-slate-200 font-semibold">{p.capex}</span>
+                </div>
+                <div className="text-xs text-slate-400 mt-1 leading-relaxed border-t border-slate-700 pt-2">{p.note}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    case "income_assets":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-3 gap-4 flex-1">
+            {slide.categories.map((cat, i) => (
+              <div key={i} className="bg-slate-800/60 border border-slate-700 rounded-xl p-4 flex flex-col gap-3">
+                <div className="font-bold text-base border-b pb-2" style={{ color: cat.color, borderColor: cat.color + "44" }}>{cat.name}</div>
+                <div className="flex flex-col gap-1.5 flex-1">
+                  {cat.items.map((item, j) => (
+                    <div key={j} className="flex gap-2 items-start">
+                      <span className="flex-shrink-0 mt-0.5" style={{ color: cat.color }}>▸</span>
+                      <span className="text-slate-300 text-xs leading-relaxed">{item}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="border-t border-slate-700 pt-2 text-center">
+                  <div><div className="text-green-400 font-bold text-sm">{cat.revenue} <span className="text-slate-500 text-xs font-normal">M NIS</span></div><div className="text-slate-500 text-xs">Annual Revenue</div></div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    case "storage":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-2 gap-6 flex-1">
+            <div className="flex flex-col gap-3">
+              {slide.bullets.map((b, i) => (
+                <div key={i} className="flex gap-3 items-start bg-slate-800/50 rounded-lg p-3 border border-slate-700">
+                  <span className="text-amber-400 text-sm mt-0.5 flex-shrink-0">&#9658;</span>
+                  <span className="text-slate-200 text-xs leading-relaxed">{b}</span>
+                </div>
+              ))}
+            </div>
+            <div className="flex flex-col gap-2">
+              <div className="text-slate-400 text-xs uppercase tracking-wider mb-2">Cumulative Storage Pipeline (MWh)</div>
+              <div className="flex items-end gap-4 h-40">
+                {slide.chartData.map((d, i) => {
+                  const max = 7686;
+                  return (
+                    <div key={i} className="flex flex-col items-center gap-1 flex-1">
+                      <span className="text-amber-400 text-xs font-bold">{(d.mwh/1000).toFixed(1)}K</span>
+                      <div style={{ height: `${(d.mwh / max) * 110}px`, backgroundColor: "#F0B429", minHeight: "8px" }} className="w-full rounded-t" />
+                      <span className="text-slate-400 text-xs">{d.year}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+
+    case "asset_upgrade":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-2 gap-4 flex-1">
+            {slide.levers.map((l, i) => (
+              <div key={i} className="bg-slate-800/60 border border-slate-700 rounded-xl p-5 flex flex-col gap-3">
+                <div className="flex items-center gap-3">
+                  <span className="text-2xl">{l.icon}</span>
+                  <span className="text-white font-bold text-sm">{l.title}</span>
+                </div>
+                <p className="text-slate-300 text-xs leading-relaxed">{l.desc}</p>
+              </div>
+            ))}
+          </div>
+          <div className="bg-amber-400/10 border border-amber-400/40 rounded-xl p-4 text-center">
+            <span className="text-amber-300 font-bold text-sm">{slide.highlight}</span>
+          </div>
+        </div>
+      );
+
+    case "solar_fencing":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-2 gap-4 flex-1">
+            <div className="flex flex-col gap-2">
+              <div className="text-slate-400 text-xs uppercase tracking-wider mb-1">Key Highlights</div>
+              {slide.highlights.map((h, i) => (
+                <div key={i} className="flex gap-3 items-start bg-slate-800/50 border border-slate-700 rounded-xl p-3">
+                  <span className="text-lg flex-shrink-0">{h.icon}</span>
+                  <span className="text-slate-200 text-xs leading-relaxed">{h.text}</span>
+                </div>
+              ))}
+            </div>
+            <div className="flex flex-col gap-2">
+              <div className="text-slate-400 text-xs uppercase tracking-wider mb-1">Competitive Advantages</div>
+              {slide.advantages.map((a, i) => (
+                <div key={i} className="bg-slate-800/60 border border-slate-700 rounded-xl p-3 flex flex-col gap-1">
+                  <div className="flex items-center gap-2">
+                    <span className="text-base">{a.icon}</span>
+                    <span className="text-amber-400 font-semibold text-xs">{a.title}</span>
+                  </div>
+                  <p className="text-slate-300 text-xs leading-relaxed">{a.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      );
+
+    case "agrivoltaic":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-2 gap-3 flex-1">
+            {slide.highlights.map((h, i) => (
+              <div key={i} className="flex gap-3 items-start bg-slate-800/50 border border-slate-700 rounded-xl p-3">
+                <span className="text-lg flex-shrink-0">{h.icon}</span>
+                <span className="text-slate-200 text-xs leading-relaxed">{h.text}</span>
+              </div>
+            ))}
+          </div>
+          <div className="bg-green-900/20 border border-green-500/30 rounded-xl p-4">
+            <span className="text-green-400 text-sm font-semibold">{slide.benefit}</span>
+          </div>
+        </div>
+      );
+
+    case "market":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-3 gap-4">
+            {slide.stats.map((s, i) => (
+              <div key={i} className="bg-gradient-to-b from-amber-400/10 to-transparent border border-amber-400/30 rounded-xl p-5 text-center">
+                <div className="text-4xl font-black text-amber-400">{s.value}</div>
+                <div className="text-white font-semibold text-sm mt-1">{s.label}</div>
+                <div className="text-slate-400 text-xs mt-1">{s.sub}</div>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-col gap-2 flex-1 justify-center">
+            <div className="text-slate-400 text-xs uppercase tracking-wider mb-1">Key Market Catalysts</div>
+            {slide.catalysts.map((c, i) => (
+              <div key={i} className="flex gap-3 items-start">
+                <span className="text-green-400 text-xs mt-0.5 flex-shrink-0">&#10003;</span>
+                <span className="text-slate-200 text-sm">{c}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    case "balance_sheet":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b border-amber-400/30">
+                <th className="text-left py-3 text-slate-400 font-normal text-xs">Line Item</th>
+                {slide.headers.map((h, i) => (
+                  <th key={i} className="text-right py-3 text-amber-400 font-semibold text-xs">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {slide.rows.map((row, i) => (
+                <tr key={i} className={`border-b border-slate-800 ${row.bold ? "bg-slate-800/40" : ""}`}>
+                  <td className={`py-2.5 pr-4 text-xs ${row.bold ? "text-white font-bold" : "text-slate-300"}`}>{row.label}</td>
+                  {[row.col1, row.col2, row.col3].map((val, j) => (
+                    <td key={j} className={`py-2.5 text-right text-xs ${row.bold ? "text-white font-bold" : "text-slate-300"}`}>{val}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+
+    case "revenue_forecast": {
+      const rfMax = Math.max(...slide.chartData.map(d => d.revenue));
+      const rfMetrics = [
+        { key: "revenue", label: "Revenue", color: "#F0B429" },
+        { key: "ebitda",  label: "EBITDA",  color: "#10B981" },
+        { key: "ffo",     label: "FFO",     color: "#8B5CF6" },
+        { key: "fcf",     label: "FCF",     color: "#3B82F6" },
+      ];
+      return (
+        <div className="flex flex-col gap-3 h-full">
+          <div>
+            <h2 className="text-2xl font-bold text-white">{slide.title}{slide.footnotes && slide.footnotes.length > 0 && <sup className="text-amber-400 text-xs ml-1 font-normal">{slide.footnotes}</sup>}</h2>
+            <p className="text-slate-400 text-sm">{slide.subtitle}</p>
+          </div>
+          {/* Grouped bar chart */}
+          <div className="flex items-end gap-8 h-44 px-4">
+            {slide.chartData.map((d, i) => (
+              <div key={i} className="flex flex-col items-center gap-1 flex-1">
+                <div className="flex items-end gap-1.5 w-full justify-center" style={{ height: "120px" }}>
+                  {rfMetrics.map((m) => (
+                    <div key={m.key} className="flex flex-col items-center gap-0.5 flex-1">
+                      <span className="text-xs font-bold" style={{ color: m.color }}>{d[m.key]}</span>
+                      <div className="w-full rounded-t" style={{ height: `${(d[m.key] / rfMax) * 100}px`, backgroundColor: m.color, minHeight: "6px" }} />
+                    </div>
+                  ))}
+                </div>
+                <span className="text-slate-400 text-xs font-semibold">{d.year}</span>
+              </div>
+            ))}
+            <div className="flex flex-col gap-1.5 self-end pb-6 ml-2">
+              {rfMetrics.map(m => (
+                <span key={m.key} className="flex items-center gap-1.5 text-xs text-slate-300">
+                  <span className="w-3 h-3 rounded-sm inline-block flex-shrink-0" style={{ backgroundColor: m.color }} />{m.label}
+                </span>
+              ))}
+            </div>
+          </div>
+          {/* Table - EPC + O&M only */}
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b border-amber-400/30">
+                <th className="text-left py-2 text-slate-400 font-normal text-xs">Revenue Stream</th>
+                {slide.table.headers.slice(1).map((h, i) => (
+                  <th key={i} className="text-right py-2 text-amber-400 font-semibold text-xs">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {slide.table.rows.map((row, i) => {
+                const isTotal = i === slide.table.rows.length - 1;
+                return (
+                  <tr key={i} className={`border-b border-slate-800 ${isTotal ? "bg-slate-800/60" : ""}`}>
+                    <td className={`py-2 text-xs ${isTotal ? "text-white font-bold" : "text-slate-300"}`}>{row[0]}</td>
+                    {row.slice(1).map((val, j) => (
+                      <td key={j} className={`py-2 text-right text-xs ${isTotal ? "text-amber-400 font-bold" : "text-slate-300"}`}>{val}</td>
+                    ))}
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      );
+    }
+
+    case "closing":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <div className="text-center">
+            <h2 className="text-2xl font-bold text-amber-400">{slide.title}</h2>
+            <p className="text-slate-400 text-sm mt-1">{slide.subtitle}</p>
+          </div>
+          <div className="grid grid-cols-2 gap-3 flex-1">
+            {slide.points.map((p, i) => (
+              <div key={i} className="flex items-start gap-3 bg-slate-800/60 border border-slate-700 rounded-xl p-4">
+                <span className="text-2xl flex-shrink-0">{p.icon}</span>
+                <span className="text-slate-200 text-sm leading-relaxed">{p.text}</span>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-1 text-slate-600 text-xs">
+            TERALIGHT &middot; Investors Presentation &middot; August 2025 &middot; Not an offer of securities
+          </div>
+        </div>
+      );
+
+    case "footnotes":
+      return (
+        <div className="flex flex-col gap-4 h-full">
+          <h2 className="text-xl font-bold text-amber-400 border-b border-slate-700 pb-3">{slide.title}</h2>
+          <div className="flex flex-col gap-2 overflow-auto">
+            {slide.notes.map((n, i) => (
+              <div key={i} className="flex gap-3 items-start">
+                <span className="text-amber-400 font-bold text-xs flex-shrink-0 w-4 mt-0.5">{n.num}.</span>
+                <p className="text-slate-300 text-xs leading-relaxed">{n.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
+    default:
+      return <div className="text-slate-400">Slide content unavailable</div>;
+  }
+}
+
+function App() {
+  const [current, setCurrent] = React.useState(0);
+  const [animating, setAnimating] = React.useState(false);
+
+  const goTo = (idx) => {
+    if (animating || idx === current) return;
+    setAnimating(true);
+    setTimeout(() => { setCurrent(idx); setAnimating(false); }, 180);
+  };
+
+  const prev = () => goTo(Math.max(0, current - 1));
+  const next = () => goTo(Math.min(slides.length - 1, current + 1));
+
+  React.useEffect(() => {
+    const handler = (e) => {
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") next();
+      if (e.key === "ArrowLeft" || e.key === "ArrowUp") prev();
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, [current, animating]);
+
+  const slide = slides[current];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-white flex flex-col" style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}>
+      {/* Header */}
+      <div className="flex items-center justify-between px-6 py-3 border-b border-slate-800 bg-slate-900/90 backdrop-blur flex-shrink-0">
+        <div className="flex items-center gap-3">
+          <span className="font-black text-sm tracking-widest">
+            <span style={{ color: "#1A5C38" }}>TERA</span><span style={{ color: "#F0B429" }}>LIGHT</span>
+          </span>
+          <span className="text-slate-700 text-xs">&middot;</span>
+          <span className="text-slate-400 text-xs">Investors Presentation &middot; August 2025</span>
+        </div>
+        <div className="flex items-center gap-3">
+          <span className="text-slate-500 text-xs">{current + 1} of {slides.length}</span>
+          <div className="flex gap-1">
+            {slides.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => goTo(i)}
+                className={`h-1.5 rounded-full transition-all duration-300 ${i === current ? "w-6 bg-amber-400" : "w-1.5 bg-slate-700 hover:bg-slate-500"}`}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Body */}
+      <div className="flex flex-1 overflow-hidden">
+        {/* Sidebar */}
+        <div className="w-44 border-r border-slate-800 bg-slate-900/30 flex flex-col py-1 overflow-y-auto flex-shrink-0">
+          {slides.map((s, i) => (
+            <button
+              key={i}
+              onClick={() => goTo(i)}
+              className={`text-left px-3 py-2 text-xs transition-all border-l-2 ${
+                i === current
+                  ? "border-amber-400 bg-amber-400/10 text-amber-300"
+                  : "border-transparent text-slate-500 hover:text-slate-300 hover:bg-slate-800/30"
+              }`}
+            >
+              <span className="text-slate-700 mr-1.5 font-mono">{String(i + 1).padStart(2, "0")}</span>
+              <span className="truncate">{s.title || "Slide"}</span>
+            </button>
+          ))}
+        </div>
+
+        {/* Slide */}
+        <div className="flex-1 flex flex-col overflow-hidden">
+          <div className={`flex-1 p-8 overflow-auto transition-opacity duration-200 ${animating ? "opacity-0" : "opacity-100"}`}>
+            <SlideContent slide={slide} />
+          </div>
+
+          {/* Footer */}
+          <div className="flex items-center justify-between px-8 py-3 border-t border-slate-800 bg-slate-900/60 flex-shrink-0">
+            <button
+              onClick={prev}
+              disabled={current === 0}
+              className="px-4 py-1.5 rounded-lg text-sm text-slate-400 hover:text-white hover:bg-slate-800 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
+            >
+              &larr; Previous
+            </button>
+            <span className="text-slate-600 text-xs">Use &larr; &rarr; arrow keys to navigate</span>
+            <button
+              onClick={next}
+              disabled={current === slides.length - 1}
+              className="px-4 py-1.5 rounded-lg text-sm bg-amber-400/10 text-amber-400 border border-amber-400/30 hover:bg-amber-400/20 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
+            >
+              Next &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+function MobileSlideView({ slides }) {
+  const [current, setCurrent] = React.useState(0);
+  const [menuOpen, setMenuOpen] = React.useState(false);
+  const touchStartX = React.useRef(null);
+  const touchStartY = React.useRef(null);
+
+  const goTo = (idx) => {
+    setCurrent(Math.max(0, Math.min(slides.length - 1, idx)));
+    setMenuOpen(false);
+    window.scrollTo(0, 0);
+  };
+  const handleTouchStart = (e) => {
+    touchStartX.current = e.touches[0].clientX;
+    touchStartY.current = e.touches[0].clientY;
+  };
+  const handleTouchEnd = (e) => {
+    if (!touchStartX.current) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    const dy = Math.abs(e.changedTouches[0].clientY - touchStartY.current);
+    if (Math.abs(dx) > 50 && dy < 80) dx < 0 ? goTo(current + 1) : goTo(current - 1);
+    touchStartX.current = null;
+  };
+  const slide = slides[current];
+  const pct = ((current + 1) / slides.length) * 100;
+  return (
+    <div style={{display:"flex",flexDirection:"column",minHeight:"100vh",background:"#020617",color:"white",fontFamily:"system-ui,sans-serif"}}>
+      <div style={{position:"sticky",top:0,zIndex:50,display:"flex",alignItems:"center",justifyContent:"space-between",padding:"12px 16px",background:"rgba(15,23,42,0.98)",borderBottom:"1px solid #1e293b"}}>
+        <span style={{fontWeight:900,fontSize:16,letterSpacing:"0.15em"}}>
+          <span style={{color:"#1A5C38"}}>TERA</span><span style={{color:"#F0B429"}}>LIGHT</span>
+        </span>
+        <div style={{display:"flex",alignItems:"center",gap:12}}>
+          <span style={{color:"#64748b",fontSize:12}}>{current+1}/{slides.length}</span>
+          <button onClick={()=>setMenuOpen(!menuOpen)} style={{background:"none",border:"none",color:"#94a3b8",cursor:"pointer",fontSize:20,padding:4,lineHeight:1}}>{menuOpen?"✕":"☰"}</button>
+        </div>
+      </div>
+      {menuOpen && (
+        <div style={{position:"fixed",inset:0,zIndex:40,background:"rgba(2,6,23,0.98)",overflowY:"auto",paddingTop:60}}>
+          <div style={{padding:16}}>
+            <p style={{color:"#475569",fontSize:11,textTransform:"uppercase",letterSpacing:"0.1em",marginBottom:12}}>All Slides</p>
+            {slides.map((s,i)=>(
+              <button key={i} onClick={()=>goTo(i)} style={{display:"block",width:"100%",textAlign:"left",padding:"10px 16px",borderRadius:10,fontSize:13,cursor:"pointer",marginBottom:4,background:i===current?"rgba(240,180,41,0.12)":"transparent",border:i===current?"1px solid rgba(240,180,41,0.3)":"1px solid transparent",color:i===current?"#fbbf24":"#94a3b8"}}>
+                <span style={{color:"#334155",marginRight:8,fontFamily:"monospace",fontSize:11}}>{String(i+1).padStart(2,"0")}</span>
+                {s.title||"Slide"}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+      <div style={{height:2,background:"#1e293b",flexShrink:0}}>
+        <div style={{height:"100%",background:"#F0B429",width:pct+"%",transition:"width 0.3s"}}/>
+      </div>
+      <div style={{flex:1,padding:16,overflowY:"auto"}} onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}>
+        <SlideContent slide={slide}/>
+      </div>
+      <div style={{position:"sticky",bottom:0,display:"flex",alignItems:"center",justifyContent:"space-between",padding:"10px 16px",background:"rgba(15,23,42,0.98)",borderTop:"1px solid #1e293b"}}>
+        <button onClick={()=>goTo(current-1)} disabled={current===0} style={{padding:"8px 16px",borderRadius:8,fontSize:13,background:"none",border:"none",color:"#94a3b8",cursor:current===0?"not-allowed":"pointer",opacity:current===0?0.3:1}}>← Prev</button>
+        <div style={{display:"flex",gap:3,alignItems:"center"}}>
+          {slides.map((_,i)=><div key={i} onClick={()=>goTo(i)} style={{borderRadius:9999,cursor:"pointer",transition:"all 0.3s",width:i===current?16:6,height:6,background:i===current?"#F0B429":"#334155"}}/>)}
+        </div>
+        <button onClick={()=>goTo(current+1)} disabled={current===slides.length-1} style={{padding:"8px 16px",borderRadius:8,fontSize:13,background:"rgba(240,180,41,0.1)",border:"1px solid rgba(240,180,41,0.3)",color:"#F0B429",cursor:current===slides.length-1?"not-allowed":"pointer",opacity:current===slides.length-1?0.3:1}}>Next →</button>
+      </div>
+    </div>
+  );
+}
+
+function DesktopView({ slides }) {
+  const [current, setCurrent] = React.useState(0);
+  const [animating, setAnimating] = React.useState(false);
+  const goTo = (idx) => {
+    if (animating || idx === current) return;
+    setAnimating(true);
+    setTimeout(()=>{setCurrent(idx);setAnimating(false);},180);
+  };
+  React.useEffect(()=>{
+    const h = (e) => {
+      if (e.key==="ArrowRight"||e.key==="ArrowDown") goTo(Math.min(slides.length-1,current+1));
+      if (e.key==="ArrowLeft"||e.key==="ArrowUp") goTo(Math.max(0,current-1));
+    };
+    window.addEventListener("keydown",h);
+    return ()=>window.removeEventListener("keydown",h);
+  },[current,animating]);
+  const slide = slides[current];
+  return (
+    <div style={{height:"100vh",display:"flex",flexDirection:"column",overflow:"hidden",background:"#020617",color:"white",fontFamily:"system-ui,sans-serif"}}>
+      <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",padding:"10px 24px",background:"#0f172a",borderBottom:"1px solid #1e293b",flexShrink:0}}>
+        <div style={{display:"flex",alignItems:"center",gap:12}}>
+          <span style={{fontWeight:900,fontSize:13,letterSpacing:"0.15em"}}>
+            <span style={{color:"#1A5C38"}}>TERA</span><span style={{color:"#F0B429"}}>LIGHT</span>
+          </span>
+          <span style={{color:"#334155"}}>·</span>
+          <span style={{color:"#64748b",fontSize:12}}>Investors Presentation · August 2025</span>
+        </div>
+        <div style={{display:"flex",alignItems:"center",gap:12}}>
+          <span style={{color:"#475569",fontSize:12}}>{current+1} of {slides.length}</span>
+          <div style={{display:"flex",gap:4}}>
+            {slides.map((_,i)=>(
+              <div key={i} onClick={()=>goTo(i)} style={{height:6,borderRadius:9999,cursor:"pointer",transition:"all 0.3s",width:i===current?24:6,background:i===current?"#F0B429":"#334155"}}/>
+            ))}
+          </div>
+        </div>
+      </div>
+      <div style={{display:"flex",flex:1,overflow:"hidden"}}>
+        <div style={{width:176,borderRight:"1px solid #1e293b",background:"#0a1628",display:"flex",flexDirection:"column",overflowY:"auto",flexShrink:0,paddingTop:4}}>
+          {slides.map((s,i)=>(
+            <button key={i} onClick={()=>goTo(i)} style={{textAlign:"left",padding:"8px 12px",fontSize:11,cursor:"pointer",background:i===current?"rgba(240,180,41,0.08)":"transparent",borderLeft:i===current?"2px solid #F0B429":"2px solid transparent",color:i===current?"#fbbf24":"#64748b",border:"none",borderLeft:i===current?"2px solid #F0B429":"2px solid transparent",whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis",display:"block",width:"100%"}}>
+              <span style={{color:"#334155",marginRight:6,fontFamily:"monospace"}}>{String(i+1).padStart(2,"0")}</span>
+              {s.title||"Slide"}
+            </button>
+          ))}
+        </div>
+        <div style={{flex:1,display:"flex",flexDirection:"column",overflow:"hidden"}}>
+          <div style={{flex:1,padding:32,overflowY:"auto",opacity:animating?0:1,transition:"opacity 0.18s"}}>
+            <SlideContent slide={slide}/>
+          </div>
+          <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",padding:"10px 32px",background:"#0a1628",borderTop:"1px solid #1e293b",flexShrink:0}}>
+            <button onClick={()=>goTo(Math.max(0,current-1))} disabled={current===0} style={{padding:"6px 16px",borderRadius:8,fontSize:13,background:"none",border:"none",color:"#94a3b8",cursor:current===0?"not-allowed":"pointer",opacity:current===0?0.3:1}}>← Previous</button>
+            <span style={{color:"#334155",fontSize:12}}>Use ← → arrow keys to navigate</span>
+            <button onClick={()=>goTo(Math.min(slides.length-1,current+1))} disabled={current===slides.length-1} style={{padding:"6px 16px",borderRadius:8,fontSize:13,background:"rgba(240,180,41,0.1)",border:"1px solid rgba(240,180,41,0.3)",color:"#F0B429",cursor:current===slides.length-1?"not-allowed":"pointer",opacity:current===slides.length-1?0.3:1}}>Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function RootApp() {
+  const [isMobile, setIsMobile] = React.useState(window.innerWidth < 768);
+  React.useEffect(()=>{
+    const h = ()=>setIsMobile(window.innerWidth < 768);
+    window.addEventListener("resize",h);
+    return ()=>window.removeEventListener("resize",h);
+  },[]);
+  return isMobile ? <MobileSlideView slides={slides}/> : <DesktopView slides={slides}/>;
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<RootApp/>);
+
+  </script>
+</body>
+</html>
